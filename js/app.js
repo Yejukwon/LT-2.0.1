@@ -63,7 +63,7 @@ svg.call(
 );
 
 Promise.all([
-  d3.csv("data/works.csv"),
+  d3.csv("data/works_summary_deleted.csv"),
   d3.csv("data/work_tags.csv"),
   d3.csv("data/tag_metadata.csv")
 ])

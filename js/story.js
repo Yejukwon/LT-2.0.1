@@ -78,7 +78,7 @@ function storyText(key) {
 }
 
 Promise.all([
-  d3.csv("data/works.csv"),
+  d3.csv("data/works_summary_deleted.csv"),
   d3.csv("data/work_tags.csv"),
   d3.csv("data/tag_metadata.csv")
 ]).then(([works, workTags, metadata]) => {
@@ -97,7 +97,7 @@ Promise.all([
 }).catch((error) => {
   console.error(error);
   d3.select("#story-inspector").html(
-    "Failed to load CSV files. Check that data/works.csv, data/work_tags.csv, and data/tag_metadata.csv exist."
+    "Failed to load CSV files. Check that data/works_summary_deleted.csv, data/work_tags.csv, and data/tag_metadata.csv exist."
   );
 });
 
